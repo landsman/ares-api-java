@@ -30,8 +30,8 @@ release signing key are shared with the other `cz.insuit` libraries; how each wa
 This repository only needs the four secrets, each value from 1Password, typed when asked:
 
 ```sh
-gh secret set MAVEN_CENTRAL_USERNAME -R landsman/ares-api-java
-gh secret set MAVEN_CENTRAL_PASSWORD -R landsman/ares-api-java
+gh secret set MAVEN_CENTRAL_TOKEN_USERNAME -R landsman/ares-api-java
+gh secret set MAVEN_CENTRAL_TOKEN_PASSWORD -R landsman/ares-api-java
 gh secret set SIGNING_KEY -R landsman/ares-api-java            # the armored secret key
 gh secret set SIGNING_KEY_PASSWORD -R landsman/ares-api-java
 ```
